@@ -1,0 +1,11 @@
+.git
+.gitignore
+.next
+out
+node_modules
+npm-debug.log
+.env*
+firebase-debug.log
+.firebase
+.vscode
+README.md
